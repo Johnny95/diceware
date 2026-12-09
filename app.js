@@ -82,7 +82,7 @@ async function init() {
         if(!response.ok) throw Error('Cannot load words.txt');
         for(const line of (await response.text()).trim().split(/\r?\n/)) {
             const parts=line.trim().split(/\s+/);
-            if(parts.length!==2 || !/^[1-6]{5}$/.test(parts[0]) || !/^[a-z]+$/.test(parts[1]) || words.has(parts[0])) throw Error('Invalid word list');
+            if(parts.length!==2 || !/^[1-6]{5}$/.test(parts[0]) || !/^[a-z-]+$/.test(parts[1]) || words.has(parts[0])) throw Error('Invalid word list');
             words.set(parts[0],parts[1]);
         }
         if(words.size!==7776 || new Set(words.values()).size!==7776) throw Error('Expected 7,776 unique words and keys');
