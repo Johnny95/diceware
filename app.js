@@ -70,11 +70,11 @@ let lastFrame = -Infinity;
 // ==========================================
 
 const shuffleSound = new Audio('dice_shake.wav');
-//const clickSound = new Audio('dice_shake.wav');
+const clickSound = new Audio('dice_shake.wav');
 
-shuffleSound.loop = false;
+shuffleSound.loop = true;
 shuffleSound.volume = 0.7;
-//clickSound.volume = 0.7;
+clickSound.volume = 0.7;
 
 function startSound() {
     if (!$('sound').checked) return;
