@@ -1,25 +1,27 @@
+
 <!doctype html>
 <html lang="en">
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>Password Generator</title>
+        <title>Dice Randomiser</title>
         <link rel="stylesheet" href="style.css">
     </head>
 
     <body>
         <main>
-            <h1>Password Generator</h1>
+            <h1>Dice Randomiser</h1>
 
             <p>Tap Roll or press space to roll the dice!</p>
 
-            <div id="dice" aria-hidden="true"></div>
+            <div id="dice"></div>
 
             <p id="numbers">Ready to roll</p>
 
             <div class="result" aria-live="polite">
-                <small>Selected word</small>
+                <small>Generated passphrase</small>
                 <h2 id="word">—</h2>
+                <p id="count">Words: 0 / 6</p>
             </div>
 
             <label>
@@ -27,13 +29,27 @@
                 Use orange die for capitalisation
             </label>
 
-            <button id="roll" disabled>Roll dice</button>
+            <label>
+                <input type="checkbox" id="sound">
+                Enable sound effects
+            </label>
+
+            <div class="controls">
+                <button id="roll" disabled>Roll dice</button>
+                <button id="manual" disabled>Manual roll</button>
+                <button id="reset">Reset</button>
+            </div>
 
             <p id="status" role="status">Loading word list…</p>
 
             <p class="note">
                 First five dice select a word.
                 Orange: 1–3 lowercase, 4–6 capitalised when enabled.
+            </p>
+
+            <p class="note">
+                Tap individual dice to roll or stop them.
+                Individual practice rolls do not add words.
             </p>
         </main>
 
