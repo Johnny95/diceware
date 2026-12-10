@@ -1,1 +1,60 @@
-*{box-sizing:border-box}body{margin:0;background:#1e232d;color:#c8d2dc;font:18px system-ui,sans-serif;min-height:100dvh;display:grid;place-items:center;padding:24px}main{width:min(100%,850px);text-align:center}h1{font-size:clamp(28px,5vw,42px);margin:0}#dice{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(10px,3vw,30px);margin:40px auto;max-width:780px}.die{width:100%;aspect-ratio:1;display:block;will-change:transform}#numbers{font-size:clamp(20px,4vw,34px);font-variant-numeric:tabular-nums}.result{background:#151922;border-radius:16px;padding:18px;margin:24px 0}h2{font-size:clamp(28px,6vw,42px);margin:8px;overflow-wrap:anywhere}small,.note,#status{font-size:14px}label{display:block;margin:20px 0}input{accent-color:#83bda0}button{font:inherit;font-weight:700;color:#15251c;background:#83bda0;border:0;border-radius:12px;padding:16px;width:100%;max-width:400px;cursor:pointer;touch-action:manipulation}button:disabled{opacity:.5;cursor:default}button:focus-visible,input:focus-visible{outline:3px solid white;outline-offset:4px}@media(max-width:600px){#dice{grid-template-columns:repeat(3,minmax(0,1fr));max-width:360px;margin:24px auto}}
+
+/* Additional controls */
+
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 16px;
+}
+
+.controls button {
+    flex: 1 1 120px;
+    min-height: 44px;
+}
+
+#reset {
+    background: #465264;
+    color: white;
+}
+
+#manual {
+    background: #d49324;
+    color: #19191e;
+}
+
+/* Interactive dice */
+
+.die {
+    cursor: pointer;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+    user-select: none;
+}
+
+.die:focus-visible {
+    outline: 2px solid #ffffff;
+    outline-offset: 4px;
+    border-radius: 18px;
+}
+
+/* Passphrase display */
+
+#word {
+    overflow-wrap: anywhere;
+    line-height: 1.5;
+}
+
+#count {
+    font-size: 0.85rem;
+    opacity: 0.7;
+}
+
+label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin: 12px 0;
+}
