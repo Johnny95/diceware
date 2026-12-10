@@ -73,8 +73,8 @@ const shuffleSound = new Audio('dice_shake.wav');
 const clickSound = new Audio('dice_shake.wav');
 
 shuffleSound.loop = true;
-shuffleSound.volume = 0.5;
-clickSound.volume = 0.7;
+shuffleSound.volume = 0.7;
+clickSound.volume = 0.0;
 
 function startSound() {
     if (!$('sound').checked) return;
