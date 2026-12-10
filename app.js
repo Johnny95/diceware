@@ -36,7 +36,7 @@ function showWord() {
     let word = words.get(key);
     passphrase.push(word);
     if ($('capital').checked && result[5]>=4) word = word[0].toUpperCase()+word.slice(1);
-    $('word').textContent = word;
+    $('word').textContent = passphrase;
 }
 function startRoll() {
     if (!ready || rolling) return;
