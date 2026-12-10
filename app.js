@@ -7,6 +7,7 @@ const words = new Map();
 let rolling = false;
 let ready = false;
 let result = null;
+let passphrase = []
 const dice = [];
 const NS = 'http://www.w3.org/2000/svg';
 function svgElement(name, attrs) {
@@ -33,6 +34,7 @@ function showWord() {
     if (!result || rolling) return;
     const key = result.slice(0,5).join('');
     let word = words.get(key);
+    passphrase.push(word);
     if ($('capital').checked && result[5]>=4) word = word[0].toUpperCase()+word.slice(1);
     $('word').textContent = word;
 }
