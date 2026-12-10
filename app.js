@@ -69,8 +69,8 @@ let lastFrame = -Infinity;
 // 3. SOUND EFFECTS
 // ==========================================
 
-const shuffleSound = new Audio('shake.wav');
-const clickSound = new Audio('shuffle.wav');
+const shuffleSound = new Audio('dice_shake.wav');
+const clickSound = new Audio('dice_shake.wav');
 
 shuffleSound.loop = true;
 shuffleSound.volume = 0.5;
