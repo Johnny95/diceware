@@ -65,16 +65,15 @@ let animationId = null;
 let lastFrame = -Infinity;
 
 
+
 // ==========================================
 // 3. SOUND EFFECTS
 // ==========================================
 
 const shuffleSound = new Audio('dice_shake.wav');
-const clickSound = new Audio('dice_shake.wav');
 
 shuffleSound.loop = true;
 shuffleSound.volume = 0.7;
-clickSound.volume = 0.7;
 
 function startSound() {
     if (!$('sound').checked) return;
@@ -87,14 +86,6 @@ function startSound() {
 function stopSound() {
     shuffleSound.pause();
     shuffleSound.currentTime = 0;
-}
-
-function playClick() {
-    if (!$('sound').checked) return;
-
-    const sound = clickSound.cloneNode();
-    sound.volume = clickSound.volume;
-    sound.play().catch(() => {});
 }
 
 
@@ -351,7 +342,7 @@ function stopDie(index) {
 
     drawDie(index, result[index]);
 
-    playClick();
+    
 }
 
 function finishRoll() {
